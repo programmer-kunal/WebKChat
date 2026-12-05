@@ -15,8 +15,9 @@ export const siteConfig = {
   copyrightYear: 2026,
 
   // Central contact & store settings
-  supportEmail: "kunal.connect7@gmail.com",
-  privacyEmail: "kunal.connect7@gmail.com",
+  url: "https://webkchat.vercel.app",
+  supportEmail: "kchat.kavtors@gmail.com",
+  privacyEmail: "kchat.kavtors@gmail.com",
   googlePlayUrl: "https://play.google.com/store/apps/details?id=com.kunal.kchat",
 
   // Third-party service documentation & privacy policies referenced in legal docs

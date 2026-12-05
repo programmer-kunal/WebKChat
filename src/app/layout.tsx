@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kchat.app"),
+  metadataBase: new URL(siteConfig.url),
   title: {
     default: "K Chat: Make Messaging Smarter",
     template: `%s | ${siteConfig.name}`,
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "K Chat: Make Messaging Smarter",
     description: siteConfig.description,
-    url: "https://kchat.app",
+    url: siteConfig.url,
     siteName: siteConfig.name,
     images: [
       {
