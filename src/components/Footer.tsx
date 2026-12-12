@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/config/site";
-import { ShieldCheck, Sparkles, MessageSquare } from "lucide-react";
+import { ShieldCheck, Sparkles, MessageSquare, ArrowUpRight } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -135,6 +135,24 @@ export default function Footer() {
                 <span className="text-xs font-medium text-slate-700">
                   {siteConfig.developerName}
                 </span>
+              </li>
+              <li className="pt-2">
+                <a
+                  href={siteConfig.developerUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center justify-between gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 p-3 transition-all hover:border-brand-500/50 hover:bg-brand-50/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500"
+                >
+                  <div className="min-w-0">
+                    <span className="block text-xs font-semibold text-navy-900 group-hover:text-brand-600 transition-colors">
+                      Built by KAVTORS
+                    </span>
+                    <span className="block text-[11px] text-slate-500 leading-snug mt-0.5">
+                      Building Modern Digital Products
+                    </span>
+                  </div>
+                  <ArrowUpRight className="w-4 h-4 shrink-0 text-slate-400 group-hover:text-brand-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
+                </a>
               </li>
             </ul>
           </div>

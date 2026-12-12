@@ -12,6 +12,7 @@ export const siteConfig = {
   description:
     "K Chat is an AI-powered intelligent real-time communication platform designed to make conversations smarter, more meaningful, and secure.",
   developerName: "KUNAL",
+  developerUrl: "https://kavtors.vercel.app/",
   copyrightYear: 2026,
 
   // Central contact & store settings

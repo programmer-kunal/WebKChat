@@ -49,7 +49,7 @@ export default function Navbar() {
               {siteConfig.name}
             </span>
             <span className="text-[9px] sm:text-[10px] font-semibold text-slate-500 tracking-wide uppercase mt-0.5 whitespace-nowrap">
-              Make Messaging Smarter
+              BY KAVTORS
             </span>
           </div>
         </Link>
