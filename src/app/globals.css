@@ -11,21 +11,81 @@
     scroll-behavior: smooth;
     color-scheme: light;
   }
-  
+
   body {
-    @apply bg-slate-50 text-slate-900 antialiased font-sans selection:bg-brand-500 selection:text-white;
+    @apply bg-white text-slate-900 antialiased font-sans selection:bg-brand-600 selection:text-white;
   }
 }
 
 @layer utilities {
   .subtle-glass {
-    background: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
   }
 
   .subtle-border {
-    border-color: rgba(226, 232, 240, 0.8);
+    border-color: rgba(226, 232, 240, 0.85);
+  }
+
+  /* Subtle architectural surfaces (3%-5% navy opacity) */
+  .bg-arch-grid {
+    background-image:
+      linear-gradient(to right, rgba(11, 19, 43, 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(11, 19, 43, 0.035) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+
+  .bg-arch-dots {
+    background-image: radial-gradient(rgba(11, 19, 43, 0.065) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 5.2s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 5.8s ease-in-out 1.4s infinite;
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-float,
+  .animate-float-delayed,
+  .animate-fade-up {
+    animation: none !important;
+    transform: none !important;
+    opacity: 1 !important;
   }
 }
 

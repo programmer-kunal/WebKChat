@@ -30,6 +30,10 @@ const config: Config = {
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
       },
+      boxShadow: {
+        tactile: "0 1px 3px rgba(11, 19, 43, 0.05), 0 1px 2px rgba(11, 19, 43, 0.03)",
+        "tactile-hover": "0 12px 30px rgba(11, 19, 43, 0.08), 0 4px 10px rgba(11, 19, 43, 0.04)",
+      },
     },
   },
   plugins: [],

@@ -34,6 +34,7 @@ export const siteConfig = {
     { name: "AI", href: "/ai" },
     { name: "Why K Chat", href: "/#why-kchat" },
     { name: "Support", href: "/support" },
+    { name: "Privacy", href: "/privacy" },
   ],
 
   // Footer navigation groups
